@@ -151,6 +151,23 @@ public class Layered2DMap<E extends Layered2DMap.MapElement> {
 			}
 	}
 
+	public void drawSquareLayer(Point pos1, Point pos2, int newValue) {
+		drawSquareLayer(0, pos1, pos2, newValue);
+	}
+
+	public void drawSquareLayer(int layer, Point pos1, Point pos2, int newValue) {
+		if (!validPoint(pos1) || !validPoint(pos2))
+			throw new RuntimeException("Invalid Point!");
+
+		int minx = Math.min(pos1.x(), pos2.x());
+		int maxx = Math.max(pos1.x(), pos2.x());
+		int miny = Math.min(pos1.y(), pos2.y());
+		int maxy = Math.max(pos1.y(), pos2.y());
+		for (int x = minx; x <= maxx; x++)
+			for (int y = miny; y <= maxy; y++)
+				setLayer(layer, new Point(x, y), newValue);
+	}
+
 	public void fillLayer(Point pos, int newValue) {
 		if (!validPoint(pos))
 			return;
