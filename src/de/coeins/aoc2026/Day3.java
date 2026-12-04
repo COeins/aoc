@@ -43,7 +43,7 @@ class Day3 implements de.coeins.aoc2023.Day<Integer> {
 							&& map.getBase(new Layered2DMap.Point(p.x() + a - b, p.y() + a + b)) == Layered2DMap.Maze.WALL
 							&& map.getBase(new Layered2DMap.Point(p.x() - b, p.y() + a)) == Layered2DMap.Maze.WALL
 					) {
-						log("found one at", p.x(), p.y(), " - ", a, b);
+						//log("found one at", p.x(), p.y(), " - ", a, b);
 						found++;
 					}
 				}

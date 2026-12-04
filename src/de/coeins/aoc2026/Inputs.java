@@ -70,6 +70,33 @@ public class Inputs {
 							".##.#",
 					LargeInputs.DAY3 });
 		} // 3
+		{
+			days.put(4, new Day4());
+			solutionsTask1.put(4, new Integer[] { 16, -1, 7920});
+			solutionsTask2.put(4, new Integer[] { -1, 16, 1912 });
+			tasks.put(4, new String[] {
+					"rgbrgbrgbr\n" +
+							"?rv\n" +
+							"o??v???y\n" +
+							"??bg?v??\n" +
+							"??b?????\n" +
+							"???",
+					"rro??\n" +
+							"?g\n" +
+							"?g???\n" +
+							"??r?????\n" +
+							"??g?\n" +
+							"??\n" +
+							"yy?v?o\n" +
+							"???v\n" +
+							"b?g??\n" +
+							"?y??v?or\n" +
+							"????r?o\n" +
+							"??\n" +
+							"?????\n" +
+							"?r??v?r",
+					LargeInputs.DAY4 });
+		} // 4
 
 	}
 }
