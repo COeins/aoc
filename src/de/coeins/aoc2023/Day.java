@@ -18,7 +18,10 @@ public interface Day<T> {
 	}
 
 	private static String toString(Object o) {
-		if (o instanceof int[] a) {
+		if (o == null) {
+			return "[null]";
+		}
+		else if (o instanceof int[] a) {
 			StringBuilder sb = new StringBuilder("[");
 			for (int a1 : a)
 				sb.append(a1).append(", ");

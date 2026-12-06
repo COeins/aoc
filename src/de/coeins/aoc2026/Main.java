@@ -17,7 +17,7 @@ public class Main {
 
 	public static void main(String[] args) {
 		// run all days
-		List<Integer> days = List.of(4);
+		List<Integer> days = List.of(6);
 
 		// run both tasks
 		List<Integer> tasks = List.of(1, 2);
